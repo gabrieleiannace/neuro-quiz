@@ -139,9 +139,27 @@ function pad(num) {
 function finishAttempt() {
     // Stop timer
     clearInterval(timerInterval);
-    alert('Attempt finished! Review your answers.');
-    // In a real app, this would submit to a server or calculate score.
-    // For now, we reveal all solutions.
+    alert('Attempt finished! Green = Correct, Red = Incorrect.');
+
+    // Reveal all solutions and provide visual feedback
     const solutions = document.querySelectorAll('.solution-box');
     solutions.forEach(s => s.classList.remove('hidden'));
+
+    currentQuestions.forEach((q, index) => {
+        const qNum = index + 1;
+        const qBlock = document.getElementById(`q-${qNum}`);
+
+        // Find selected input
+        // match the name attribute used in renderQuiz: name="q${q.id}"
+        const selectedInput = document.querySelector(`input[name="q${q.id}"]:checked`);
+        const userAnswer = selectedInput ? selectedInput.value : null;
+
+        if (userAnswer === q.answer) {
+            qBlock.classList.add('correct');
+            qBlock.classList.remove('incorrect');
+        } else {
+            qBlock.classList.add('incorrect');
+            qBlock.classList.remove('correct');
+        }
+    });
 }
