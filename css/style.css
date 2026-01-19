@@ -1,0 +1,245 @@
+:root {
+    --primary-color: #0f6cb8;
+    --primary-hover: #0c5999;
+    --bg-color: #f2f2f2;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --border-color: #dee2e6;
+    --correct-bg: #d4edda;
+    --correct-border: #c3e6cb;
+    --correct-text: #155724;
+    --nav-btn-size: 30px;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+}
+
+/* Header */
+.moodle-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0 1rem;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.course-name {
+    font-weight: normal;
+    opacity: 0.9;
+}
+
+/* Layout */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.layout-grid {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 2rem;
+}
+
+@media (max-width: 768px) {
+    .layout-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Cards */
+.card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+/* Intro Card */
+.intro-card {
+    text-align: center;
+    padding: 3rem;
+}
+
+.buttons {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+/* Question Styles */
+.question-block {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    border: 1px solid var(--border-color); /* Boundary for the whole question unit */
+    background: white;
+}
+
+.info-column {
+    width: 100px;
+    background: #f8f9fa;
+    border-right: 1px solid var(--border-color);
+    padding: 1rem;
+    font-size: 0.85rem;
+    color: #666;
+    flex-shrink: 0;
+}
+
+.q-text-column {
+    padding: 1rem;
+    flex-grow: 1;
+}
+
+.question-text {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.options-list {
+    list-style: none;
+    padding: 0;
+}
+
+.options-list li {
+    margin-bottom: 0.5rem;
+}
+
+.radio-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.radio-label input {
+    margin-top: 4px;
+}
+
+/* Solution Box */
+.solution-box {
+    margin-top: 1rem;
+    background-color: #fdfdfd;
+    border: 1px solid #e9ecef;
+    border-left: 4px solid var(--primary-color);
+    padding: 1rem;
+    font-size: 0.95rem;
+}
+
+.solution-toggle {
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 0.9rem;
+    padding: 0;
+    margin-top: 0.5rem;
+}
+
+/* Sidebar */
+.nav-card h3 {
+    margin-top: 0;
+    font-size: 1.2rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+.grid-nav {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+    margin-bottom: 1rem;
+}
+
+.nav-btn {
+    width: 100%;
+    aspect-ratio: 1;
+    border: 1px solid var(--border-color);
+    background: white;
+    font-size: 0.8rem;
+    cursor: pointer;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-btn.active {
+    border: 2px solid black;
+}
+
+.nav-btn.answered {
+    background-color: #e9ecef;
+    border-bottom: 4px solid #6c757d;
+}
+
+.timer {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #c00;
+    margin-top: 0.5rem;
+    font-family: monospace;
+}
+
+/* Buttons */
+.btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+/* Feedback */
+.correct-feedback {
+    color: var(--correct-text);
+    background-color: var(--correct-bg);
+    border: 1px solid var(--correct-border);
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+    border-radius: 4px;
+}

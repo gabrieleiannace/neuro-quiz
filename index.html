@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neuroengineering Quiz - Moodle Style</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="moodle-header">
+        <div class="header-content">
+            <span class="logo">Moodle</span>
+            <span class="course-name">Neuroengineering & BCI</span>
+            <div class="user-profile">User</div>
+        </div>
+    </header>
+
+    <div class="container" id="landing-page">
+        <div class="card intro-card">
+            <h1>Neuroengineering Exam Simulation</h1>
+            <p><strong>Attempt 1</strong></p>
+            <p>This quiz is based on the <em>NEUROENGINEERING_PAVESI.pdf</em> course notes.</p>
+            <p class="description">
+                The quiz consists of 35 randomly selected questions (or all of them in review mode).<br>
+                Time limit: <strong>None</strong> (Stopwatch mode).<br>
+                Grading method: Highest grade.
+            </p>
+            <div class="buttons">
+                <button class="btn btn-primary" onclick="startQuiz(35)">Start Quiz (35 Questions)</button>
+                <button class="btn btn-secondary" onclick="startQuiz('all')">Review All Questions</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container hidden" id="quiz-interface">
+        <div class="layout-grid">
+            
+            <!-- Question Column -->
+            <div class="main-content">
+                <div id="questions-container">
+                    <!-- Questions injected here -->
+                </div>
+                <div class="quiz-controls">
+                    <button class="btn btn-secondary" onclick="finishAttempt()">Finish Attempt ...</button>
+                </div>
+            </div>
+
+            <!-- Navigation Sidebar -->
+            <div class="sidebar">
+                <div class="card nav-card">
+                    <h3>Quiz Navigation</h3>
+                    <div id="quiz-navigation" class="grid-nav">
+                        <!-- Navigation buttons injected here -->
+                    </div>
+                    <div class="timer-section">
+                        <span>Time elapsed:</span>
+                        <div id="timer" class="timer">00:00:00</div>
+                    </div>
+                    <a href="#" onclick="finishAttempt()">Finish attempt ...</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

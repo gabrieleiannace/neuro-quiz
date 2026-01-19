@@ -1,0 +1,482 @@
+[
+    {
+        "id": 1,
+        "question": "What is the function of the Motor Cortex?",
+        "options": [
+            "Sensory processing",
+            "Generates neural impulses to control movement execution",
+            "Visual processing",
+            "Memory storage"
+        ],
+        "answer": "Generates neural impulses to control movement execution",
+        "explanation": "The primary motor cortex generates neural impulses to control movement execution."
+    },
+    {
+        "id": 2,
+        "question": "Which cortical layers are important for sensory input and motor output, respectively?",
+        "options": [
+            "Layers 1 and 2",
+            "Layers 2 and 3",
+            "Layers 4 and 5",
+            "Layers 5 and 6"
+        ],
+        "answer": "Layers 4 and 5",
+        "explanation": "Sensory input is associated with layer 4, and motor output is associated with layer 5."
+    },
+    {
+        "id": 3,
+        "question": "What are the two types of summation?",
+        "options": [
+            "Spatial and Temporal",
+            "Linear and Non-linear",
+            "Excitatory and Inhibitory",
+            "Active and Passive"
+        ],
+        "answer": "Spatial and Temporal",
+        "explanation": "Summation can be temporal (repeated inputs from one neuron) or spatial (simultaneous inputs from multiple neurons)."
+    },
+    {
+        "id": 4,
+        "question": "What is temporal summation?",
+        "options": [
+            "Multiple simultaneous inputs from different neurons",
+            "1 neuron receives 2 or more impulses in quick succession",
+            "Summation of signals from different brain regions",
+            "Integration of sensory and motor signals"
+        ],
+        "answer": "1 neuron receives 2 or more impulses in quick succession",
+        "explanation": "Temporal summation occurs when a single presynaptic neuron fires multiple times in quick succession."
+    },
+    {
+        "id": 5,
+        "question": "Where does summation occur?",
+        "options": [
+            "Dendrites",
+            "Soma",
+            "Axon hillock",
+            "Synaptic terminals"
+        ],
+        "answer": "Axon hillock",
+        "explanation": "Summation occurs at the axon hillock, determining whether the postsynaptic neuron will fire or not."
+    },
+    {
+        "id": 6,
+        "question": "Structural or 'anatomical' connectivity refers to...?",
+        "options": [
+            "Large-scale anatomical infrastructures or 'physical wirings'",
+            "Synchronized activity between brain regions",
+            "Causal influence of one neuron on another",
+            "Blood flow patterns in the brain"
+        ],
+        "answer": "Large-scale anatomical infrastructures or 'physical wirings'",
+        "explanation": "Structural connectivity represents the physical connections (axonal fibers) between different brain regions."
+    },
+    {
+        "id": 7,
+        "question": "Functional connectivity measures...?",
+        "options": [
+            "The physical connection between neurons",
+            "The extent to which signals from 2 brain regions are in synchrony",
+            "The direction of water diffusion",
+            "The metabolic rate of neurons"
+        ],
+        "answer": "The extent to which signals from 2 brain regions are in synchrony",
+        "explanation": "Functional connectivity focuses on the statistical dependency (synchrony) between brain regions, regardless of direct physical connection."
+    },
+    {
+        "id": 8,
+        "question": "DTI techniques are based on...?",
+        "options": [
+            "Magnetic resonance spectroscopy",
+            "Anisotropic diffusion of H2O molecules",
+            "Blood oxygen level dependent signals",
+            "Electrical impedance tomography"
+        ],
+        "answer": "Anisotropic diffusion of H2O molecules",
+        "explanation": "Diffusion Tensor Imaging (DTI) relies on measuring the anisotropic diffusion of water molecules to map white matter tracts."
+    },
+    {
+        "id": 9,
+        "question": "Which of the following describes 'Zone 1' in extracellular recording?",
+        "options": [
+            "< ~50 µm from electrode, distinct single-unit activity",
+            "Creates background noise only",
+            "> ~140 µm from electrode",
+            "Multiunit activity unable to be separated"
+        ],
+        "answer": "< ~50 µm from electrode, distinct single-unit activity",
+        "explanation": "In Zone 1 (<50µm), neurons are close enough to generate distinct spikes suitable for single-unit sorting."
+    },
+    {
+        "id": 10,
+        "question": "What is the purpose of Spike Sorting?",
+        "options": [
+            "To filter out noise",
+            "To assign spikes to different neurons",
+            "To measure metabolic activity",
+            "To stimulate the brain"
+        ],
+        "answer": "To assign spikes to different neurons",
+        "explanation": "Spike sorting is the process of clustering and assigning detected spikes to individual neuronal units."
+    },
+    {
+        "id": 11,
+        "question": "New-born babies already show how many muscles synergies during locomotion?",
+        "options": [
+            "4 Synergies",
+            "2 Synergies",
+            "5 Synergies",
+            "None"
+        ],
+        "answer": "2 Synergies",
+        "explanation": "Newborns show 2 muscle synergies, which later develop into 4 distinct synergies in adults."
+    },
+    {
+        "id": 12,
+        "question": "VAF (Variance Accounted For) > 90% is a criterion used for what?",
+        "options": [
+            "Estimating the correct number of muscle synergies",
+            "Determining the BOLD signal threshold",
+            "Classifying EEG rhythms",
+            "Calibrating DBS electrodes"
+        ],
+        "answer": "Estimating the correct number of muscle synergies",
+        "explanation": "A Total VAF ≥ 90% is a standard criterion to determine the optimal number of synergies in NNMF analysis."
+    },
+    {
+        "id": 13,
+        "question": "Which brain rhythm is associated with deep sleep?",
+        "options": [
+            "Delta (< 4 Hz)",
+            "Theta (4-7 Hz)",
+            "Alpha (8-12 Hz)",
+            "Beta (12-30 Hz)"
+        ],
+        "answer": "Delta (< 4 Hz)",
+        "explanation": "Delta waves are slow (< 4 Hz) and are characteristic of deep sleep."
+    },
+    {
+        "id": 14,
+        "question": "Which BCI technique requires the user to focus on a flashing stimulus at a specific frequency?",
+        "options": [
+            "P300",
+            "SSVEP (Steady-State Visual Evoked Potentials)",
+            "Motor Imagery (SMR)",
+            "Slow Cortical Potentials"
+        ],
+        "answer": "SSVEP (Steady-State Visual Evoked Potentials)",
+        "explanation": "SSVEP-BCIs rely on the user focusing on a visual stimulus flashing at a constant frequency (e.g., 8 Hz)."
+    },
+    {
+        "id": 15,
+        "question": "What is the P300 component typically elicited by?",
+        "options": [
+            "A constant background noise",
+            "A rare or 'oddball' stimulus",
+            "Regular breathing",
+            "Motor movement execution"
+        ],
+        "answer": "A rare or 'oddball' stimulus",
+        "explanation": "The P300 is an event-related potential elicited approx. 300ms after a rare or unexpected (oddball) stimulus."
+    },
+    {
+        "id": 16,
+        "question": "Deep Brain Stimulation (DBS) for Parkinson's typically targets which nucleus?",
+        "options": [
+            "Hippocampus",
+            "Subthalamic Nucleus (STN)",
+            "Amygdala",
+            "Cerebellum"
+        ],
+        "answer": "Subthalamic Nucleus (STN)",
+        "explanation": "The subthalamic nucleus (STN) is a primary target for DBS implantation to treat Parkinson's disease."
+    },
+    {
+        "id": 17,
+        "question": "What describes 'closed-loop' DBS?",
+        "options": [
+            "Stimulation is constant and pre-programmed",
+            "Stimulation adheres to a fixed schedule",
+            "Stimulation adapts based on real-time brain signal feedback",
+            "Stimulation is controlled by the patient manually"
+        ],
+        "answer": "Stimulation adapts based on real-time brain signal feedback",
+        "explanation": "Closed-loop DBS systems automatically adjust stimulation parameters based on detected biomarkers (feedback)."
+    },
+    {
+        "id": 18,
+        "question": "What does fNIRS measure?",
+        "options": [
+            "Electrical activity of neurons directly",
+            "Hemodynamic responses (oxygen concentration changes)",
+            "Water diffusion in axons",
+            "Magnetic fields generated by neurons"
+        ],
+        "answer": "Hemodynamic responses (oxygen concentration changes)",
+        "explanation": "fNIRS (functional Near-Infrared Spectroscopy) measures hemodynamic changes (oxy- and deoxy-hemoglobin) similar to fMRI."
+    },
+    {
+        "id": 19,
+        "question": "Anodal tDCS stimulation typically causes...",
+        "options": [
+            "Neuronal depolarization (increased excitability)",
+            "Neuronal hyperpolarization (decreased excitability)",
+            "Apoptosis",
+            "Action potential blockage"
+        ],
+        "answer": "Neuronal depolarization (increased excitability)",
+        "explanation": "Anodal (+) tDCS promotes depolarization, making neurons more likely to fire (increased excitability)."
+    },
+    {
+        "id": 20,
+        "question": "Cathodal tDCS stimulation typically causes...",
+        "options": [
+            "Neuronal depolarization",
+            "Neuronal hyperpolarization (decreased excitability)",
+            "Seizures",
+            "Rapid eye movement"
+        ],
+        "answer": "Neuronal hyperpolarization (decreased excitability)",
+        "explanation": "Cathodal (-) tDCS promotes hyperpolarization, inhibiting neuronal firing."
+    },
+    {
+        "id": 21,
+        "question": "What is the 'Motor Homunculus'?",
+        "options": [
+            "A philosophical concept of the mind",
+            "A distorted functional map of the body on the primary motor cortex",
+            "A type of neuron found in the cerebellum",
+            "A robot controlled by a BCI"
+        ],
+        "answer": "A distorted functional map of the body on the primary motor cortex",
+        "explanation": "The motor homunculus is a representation where body parts requiring fine control (hands, mouth) have larger cortical areas."
+    },
+    {
+        "id": 22,
+        "question": "Which of these is an invasive BCI technique?",
+        "options": [
+            "EEG (Electroencephalography)",
+            "fNIRS",
+            "ECoG (Electrocorticography)",
+            "MEG (Magnetoencephalography)"
+        ],
+        "answer": "ECoG (Electrocorticography)",
+        "explanation": "ECoG involves placing electrodes directly on the surface of the brain, making it an invasive procedure."
+    },
+    {
+        "id": 23,
+        "question": "In the context of muscle synergies, what does NNMF stand for?",
+        "options": [
+            "Neural Network Motion Factor",
+            "Non-Negative Matrix Factorization",
+            "Near-Neighbor Motion Filter",
+            "Neural Node Mapping Function"
+        ],
+        "answer": "Non-Negative Matrix Factorization",
+        "explanation": "NNMF is the algorithm used to extract muscle synergies from EMG data."
+    },
+    {
+        "id": 24,
+        "question": "What is 'Neuroplasticity'?",
+        "options": [
+            "The rigidity of the skull",
+            "The brain's ability to modify synapses over time",
+            "The usage of plastic materials in implants",
+            "The generation of new neurons only"
+        ],
+        "answer": "The brain's ability to modify synapses over time",
+        "explanation": "Neuroplasticity refers to the brain's ability to adapt and modify its connections based on experience and environment."
+    },
+    {
+        "id": 25,
+        "question": "What is a 'Dark Neuron'?",
+        "options": [
+            "A neuron that does not emit light",
+            "A neuron whose activity is not detected by extracellular recording",
+            "A dead neuron",
+            "A neuron located in the substantial nigra"
+        ],
+        "answer": "A neuron whose activity is not detected by extracellular recording",
+        "explanation": "A 'dark neuron' is active but its signals are too weak or far away to be detected by the extracellular electrode."
+    },
+    {
+        "id": 26,
+        "question": "Fractional Anisotropy (FA) = 0 indicates...",
+        "options": [
+            "Highly anisotropic diffusion (organized fibers)",
+            "Isotropic diffusion (no preferred direction)",
+            "Total blockage of diffusion",
+            "High brain activity"
+        ],
+        "answer": "Isotropic diffusion (no preferred direction)",
+        "explanation": "An FA of 0 means diffusion is equal in all directions (isotropic), typical of fluid (CSF) rather than fibers."
+    },
+    {
+        "id": 27,
+        "question": "What is the 'pruning effect'?",
+        "options": [
+            "The growth of new dendrites",
+            "The elimination of synapses that are no longer useful",
+            "The cutting of axons during surgery",
+            "A data compression technique"
+        ],
+        "answer": "The elimination of synapses that are no longer useful",
+        "explanation": "Pruning is the process where the brain removes weak or unused synaptic connections to increase efficiency."
+    },
+    {
+        "id": 28,
+        "question": "Which of the following is true about Myelin?",
+        "options": [
+            "It slows down nerve impulses",
+            "It enables saltatory conduction, increasing speed",
+            "It is found only in the dendrites",
+            "It generates the action potential"
+        ],
+        "answer": "It enables saltatory conduction, increasing speed",
+        "explanation": "Myelin insulates axons, allowing the action potential to 'jump' (saltatory conduction) between nodes of Ranvier, speeding up transmission."
+    },
+    {
+        "id": 29,
+        "question": "The 'Nodes of Ranvier' are...",
+        "options": [
+            "Insulated parts of the axon",
+            "Gaps between myelinated sections where depolarization occurs",
+            "The terminal buttons of a synapse",
+            "Located in the cell nucleus"
+        ],
+        "answer": "Gaps between myelinated sections where depolarization occurs",
+        "explanation": "The Nodes of Ranvier are the exposed gaps in the myelin sheath where ion channels are concentrated."
+    },
+    {
+        "id": 30,
+        "question": "What is the primary disadvantage of EEG for BCI?",
+        "options": [
+            "It is invasive",
+            "High cost",
+            "Low spatial resolution and sensitivity to artifacts",
+            "Cannot detect brain rhythms"
+        ],
+        "answer": "Low spatial resolution and sensitivity to artifacts",
+        "explanation": "EEG signals are smeared by the skull and skin (low spatial resolution) and easily contaminated by muscle/eye noise."
+    },
+    {
+        "id": 31,
+        "question": "Which band is 'Gamma' activity?",
+        "options": [
+            "1-4 Hz",
+            "4-8 Hz",
+            "8-12 Hz",
+            "30-100 Hz"
+        ],
+        "answer": "30-100 Hz",
+        "explanation": "Gamma waves are high frequency (30-100 Hz) and related to sensory perception and intense cognitive activity."
+    },
+    {
+        "id": 32,
+        "question": "What is the 'Cocktail Party Problem' in the context of neural recording?",
+        "options": [
+            "Difficulty in separating individual voices (signals) from a mixture",
+            "Alcohol effects on the brain",
+            "Social anxiety disorders",
+            "Mixing of chemical neurotransmitters"
+        ],
+        "answer": "Difficulty in separating individual voices (signals) from a mixture",
+        "explanation": "In neural recording, it refers to the challenge of isolating single neuron signals from the combined activity of many background neurons."
+    },
+    {
+        "id": 33,
+        "question": "Which BCI type relies on Event-Related Desynchronization (ERD) of Mu/Beta rhythms?",
+        "options": [
+            "P300 BCI",
+            "SSVEP BCI",
+            "SMR (Sensorimotor Rhythms) / Motor Imagery",
+            "Invasive BCI"
+        ],
+        "answer": "SMR (Sensorimotor Rhythms) / Motor Imagery",
+        "explanation": "Motor Imagery BCIs detect the ERD (amplitude drop) in Mu/Beta bands when a user imagines movement."
+    },
+    {
+        "id": 34,
+        "question": "What is TMS (Transcranial Magnetic Stimulation)?",
+        "options": [
+            "Direct electrical stimulation of the scalp",
+            "Uses magnetic fields to induce electrical currents in the brain",
+            "Implanted magnets in the cortex",
+            "A type of MRI scan"
+        ],
+        "answer": "Uses magnetic fields to induce electrical currents in the brain",
+        "explanation": "TMS uses a changing magnetic field to non-invasively induce electric currents in the brain tissue."
+    },
+    {
+        "id": 35,
+        "question": "What is a 'Sham Device' in tDCS studies?",
+        "options": [
+            "A broken device",
+            "A control device that mimics sensation but delivers no real stimulation",
+            "A high-power stimulation mode",
+            "A device for cleaning electrodes"
+        ],
+        "answer": "A control device that mimics sensation but delivers no real stimulation",
+        "explanation": "A sham device is used as a placebo control to ensure observed effects are due to stimulation, not expectation."
+    },
+    {
+        "id": 36,
+        "question": "Which of these is NOT a limitation of non-invasive BCI?",
+        "options": [
+            "Indirect measurement of brain activity",
+            "Low temporal resolution (for some methods)",
+            "High surgical risk",
+            "Sensitivity to artifacts"
+        ],
+        "answer": "High surgical risk",
+        "explanation": "Non-invasive BCIs (like EEG) do not involve surgery, so 'High surgical risk' is NOT a limitation for them."
+    },
+    {
+        "id": 37,
+        "question": "What is the 'Refractory Period'?",
+        "options": [
+            "Time when a neuron causes a muscle to contract",
+            "Period after an Action Potential when a new AP cannot be easily generated",
+            "The duration of a synapse",
+            "The delay in BOLD response"
+        ],
+        "answer": "Period after an Action Potential when a new AP cannot be easily generated",
+        "explanation": "After firing, the neuron enters a refractory period (absolute or relative) where it cannot fire again immediately."
+    },
+    {
+        "id": 38,
+        "question": "In DTI, what does the ellipsoid represent?",
+        "options": [
+            "The shape of the neuron soma",
+            "The shape of water diffusion at a specific location",
+            "The magnetic field strength",
+            "The density of grey matter"
+        ],
+        "answer": "The shape of water diffusion at a specific location",
+        "explanation": "The diffusion ellipsoid serves as a model for how water diffuses in 3D space within a voxel."
+    },
+    {
+        "id": 39,
+        "question": "What is the difference between DWI and DTI?",
+        "options": [
+            "DWI measures general diffusion; DTI reconstructs direction limitations",
+            "DWI is invasive; DTI is non-invasive",
+            "DWI uses X-rays; DTI uses magnetic fields",
+            "There is no difference"
+        ],
+        "answer": "DWI measures general diffusion; DTI reconstructs direction limitations",
+        "explanation": "DWI provides general diffusion weighting, while DTI uses data from multiple directions to calculate the tensor and directionality."
+    },
+    {
+        "id": 40,
+        "question": "What is the function of the Basal Ganglia?",
+        "options": [
+            "Visual processing",
+            "Control of voluntary motor movements and procedural learning",
+            "Auditory processing",
+            "Digestion control"
+        ],
+        "answer": "Control of voluntary motor movements and procedural learning",
+        "explanation": "The basal ganglia are crucial for motor control, habit learning, and the selection of action."
+    }
+]

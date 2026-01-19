@@ -1,0 +1,1598 @@
+[
+    {
+        "id": 1,
+        "question": "What is the function of the Motor Cortex?",
+        "options": [
+            "Sensory processing",
+            "Generates neural impulses to control movement execution",
+            "Visual processing",
+            "Memory storage"
+        ],
+        "answer": "Generates neural impulses to control movement execution",
+        "explanation": "The primary motor cortex generates neural impulses to control movement execution."
+    },
+    {
+        "id": 2,
+        "question": "Which cortical layers are important for sensory input and motor output, respectively?",
+        "options": [
+            "Layers 1 and 2",
+            "Layers 2 and 3",
+            "Layers 4 and 5",
+            "Layers 5 and 6"
+        ],
+        "answer": "Layers 4 and 5",
+        "explanation": "Sensory input is associated with layer 4, and motor output is associated with layer 5."
+    },
+    {
+        "id": 3,
+        "question": "What are the two types of summation?",
+        "options": [
+            "Spatial and Temporal",
+            "Linear and Non-linear",
+            "Excitatory and Inhibitory",
+            "Active and Passive"
+        ],
+        "answer": "Spatial and Temporal",
+        "explanation": "Summation can be temporal (repeated inputs from one neuron) or spatial (simultaneous inputs from multiple neurons)."
+    },
+    {
+        "id": 4,
+        "question": "What is temporal summation?",
+        "options": [
+            "Multiple simultaneous inputs from different neurons",
+            "1 neuron receives 2 or more impulses in quick succession",
+            "Summation of signals from different brain regions",
+            "Integration of sensory and motor signals"
+        ],
+        "answer": "1 neuron receives 2 or more impulses in quick succession",
+        "explanation": "Temporal summation occurs when a single presynaptic neuron fires multiple times in quick succession."
+    },
+    {
+        "id": 5,
+        "question": "Where does summation occur?",
+        "options": [
+            "Dendrites",
+            "Soma",
+            "Axon hillock",
+            "Synaptic terminals"
+        ],
+        "answer": "Axon hillock",
+        "explanation": "Summation occurs at the axon hillock, determining whether the postsynaptic neuron will fire or not."
+    },
+    {
+        "id": 6,
+        "question": "Structural or 'anatomical' connectivity refers to...?",
+        "options": [
+            "Large-scale anatomical infrastructures or 'physical wirings'",
+            "Synchronized activity between brain regions",
+            "Causal influence of one neuron on another",
+            "Blood flow patterns in the brain"
+        ],
+        "answer": "Large-scale anatomical infrastructures or 'physical wirings'",
+        "explanation": "Structural connectivity represents the physical connections (axonal fibers) between different brain regions."
+    },
+    {
+        "id": 7,
+        "question": "Functional connectivity measures...?",
+        "options": [
+            "The physical connection between neurons",
+            "The extent to which signals from 2 brain regions are in synchrony",
+            "The direction of water diffusion",
+            "The metabolic rate of neurons"
+        ],
+        "answer": "The extent to which signals from 2 brain regions are in synchrony",
+        "explanation": "Functional connectivity focuses on the statistical dependency (synchrony) between brain regions, regardless of direct physical connection."
+    },
+    {
+        "id": 8,
+        "question": "DTI techniques are based on...?",
+        "options": [
+            "Magnetic resonance spectroscopy",
+            "Anisotropic diffusion of H2O molecules",
+            "Blood oxygen level dependent signals",
+            "Electrical impedance tomography"
+        ],
+        "answer": "Anisotropic diffusion of H2O molecules",
+        "explanation": "Diffusion Tensor Imaging (DTI) relies on measuring the anisotropic diffusion of water molecules to map white matter tracts."
+    },
+    {
+        "id": 9,
+        "question": "Which of the following describes 'Zone 1' in extracellular recording?",
+        "options": [
+            "< ~50 \u00b5m from electrode, distinct single-unit activity",
+            "Creates background noise only",
+            "> ~140 \u00b5m from electrode",
+            "Multiunit activity unable to be separated"
+        ],
+        "answer": "< ~50 \u00b5m from electrode, distinct single-unit activity",
+        "explanation": "In Zone 1 (<50\u00b5m), neurons are close enough to generate distinct spikes suitable for single-unit sorting."
+    },
+    {
+        "id": 10,
+        "question": "What is the purpose of Spike Sorting?",
+        "options": [
+            "To filter out noise",
+            "To assign spikes to different neurons",
+            "To measure metabolic activity",
+            "To stimulate the brain"
+        ],
+        "answer": "To assign spikes to different neurons",
+        "explanation": "Spike sorting is the process of clustering and assigning detected spikes to individual neuronal units."
+    },
+    {
+        "id": 11,
+        "question": "New-born babies already show how many muscles synergies during locomotion?",
+        "options": [
+            "4 Synergies",
+            "2 Synergies",
+            "5 Synergies",
+            "None"
+        ],
+        "answer": "2 Synergies",
+        "explanation": "Newborns show 2 muscle synergies, which later develop into 4 distinct synergies in adults."
+    },
+    {
+        "id": 12,
+        "question": "VAF (Variance Accounted For) > 90% is a criterion used for what?",
+        "options": [
+            "Estimating the correct number of muscle synergies",
+            "Determining the BOLD signal threshold",
+            "Classifying EEG rhythms",
+            "Calibrating DBS electrodes"
+        ],
+        "answer": "Estimating the correct number of muscle synergies",
+        "explanation": "A Total VAF \u2265 90% is a standard criterion to determine the optimal number of synergies in NNMF analysis."
+    },
+    {
+        "id": 13,
+        "question": "Which brain rhythm is associated with deep sleep?",
+        "options": [
+            "Delta (< 4 Hz)",
+            "Theta (4-7 Hz)",
+            "Alpha (8-12 Hz)",
+            "Beta (12-30 Hz)"
+        ],
+        "answer": "Delta (< 4 Hz)",
+        "explanation": "Delta waves are slow (< 4 Hz) and are characteristic of deep sleep."
+    },
+    {
+        "id": 14,
+        "question": "Which BCI technique requires the user to focus on a flashing stimulus at a specific frequency?",
+        "options": [
+            "P300",
+            "SSVEP (Steady-State Visual Evoked Potentials)",
+            "Motor Imagery (SMR)",
+            "Slow Cortical Potentials"
+        ],
+        "answer": "SSVEP (Steady-State Visual Evoked Potentials)",
+        "explanation": "SSVEP-BCIs rely on the user focusing on a visual stimulus flashing at a constant frequency (e.g., 8 Hz)."
+    },
+    {
+        "id": 15,
+        "question": "What is the P300 component typically elicited by?",
+        "options": [
+            "A constant background noise",
+            "A rare or 'oddball' stimulus",
+            "Regular breathing",
+            "Motor movement execution"
+        ],
+        "answer": "A rare or 'oddball' stimulus",
+        "explanation": "The P300 is an event-related potential elicited approx. 300ms after a rare or unexpected (oddball) stimulus."
+    },
+    {
+        "id": 16,
+        "question": "Deep Brain Stimulation (DBS) for Parkinson's typically targets which nucleus?",
+        "options": [
+            "Hippocampus",
+            "Subthalamic Nucleus (STN)",
+            "Amygdala",
+            "Cerebellum"
+        ],
+        "answer": "Subthalamic Nucleus (STN)",
+        "explanation": "The subthalamic nucleus (STN) is a primary target for DBS implantation to treat Parkinson's disease."
+    },
+    {
+        "id": 17,
+        "question": "What describes 'closed-loop' DBS?",
+        "options": [
+            "Stimulation is constant and pre-programmed",
+            "Stimulation adheres to a fixed schedule",
+            "Stimulation adapts based on real-time brain signal feedback",
+            "Stimulation is controlled by the patient manually"
+        ],
+        "answer": "Stimulation adapts based on real-time brain signal feedback",
+        "explanation": "Closed-loop DBS systems automatically adjust stimulation parameters based on detected biomarkers (feedback)."
+    },
+    {
+        "id": 18,
+        "question": "What does fNIRS measure?",
+        "options": [
+            "Electrical activity of neurons directly",
+            "Hemodynamic responses (oxygen concentration changes)",
+            "Water diffusion in axons",
+            "Magnetic fields generated by neurons"
+        ],
+        "answer": "Hemodynamic responses (oxygen concentration changes)",
+        "explanation": "fNIRS (functional Near-Infrared Spectroscopy) measures hemodynamic changes (oxy- and deoxy-hemoglobin) similar to fMRI."
+    },
+    {
+        "id": 19,
+        "question": "Anodal tDCS stimulation typically causes...",
+        "options": [
+            "Neuronal depolarization (increased excitability)",
+            "Neuronal hyperpolarization (decreased excitability)",
+            "Apoptosis",
+            "Action potential blockage"
+        ],
+        "answer": "Neuronal depolarization (increased excitability)",
+        "explanation": "Anodal (+) tDCS promotes depolarization, making neurons more likely to fire (increased excitability)."
+    },
+    {
+        "id": 20,
+        "question": "Cathodal tDCS stimulation typically causes...",
+        "options": [
+            "Neuronal depolarization",
+            "Neuronal hyperpolarization (decreased excitability)",
+            "Seizures",
+            "Rapid eye movement"
+        ],
+        "answer": "Neuronal hyperpolarization (decreased excitability)",
+        "explanation": "Cathodal (-) tDCS promotes hyperpolarization, inhibiting neuronal firing."
+    },
+    {
+        "id": 21,
+        "question": "What is the 'Motor Homunculus'?",
+        "options": [
+            "A philosophical concept of the mind",
+            "A distorted functional map of the body on the primary motor cortex",
+            "A type of neuron found in the cerebellum",
+            "A robot controlled by a BCI"
+        ],
+        "answer": "A distorted functional map of the body on the primary motor cortex",
+        "explanation": "The motor homunculus is a representation where body parts requiring fine control (hands, mouth) have larger cortical areas."
+    },
+    {
+        "id": 22,
+        "question": "Which of these is an invasive BCI technique?",
+        "options": [
+            "EEG (Electroencephalography)",
+            "fNIRS",
+            "ECoG (Electrocorticography)",
+            "MEG (Magnetoencephalography)"
+        ],
+        "answer": "ECoG (Electrocorticography)",
+        "explanation": "ECoG involves placing electrodes directly on the surface of the brain, making it an invasive procedure."
+    },
+    {
+        "id": 23,
+        "question": "In the context of muscle synergies, what does NNMF stand for?",
+        "options": [
+            "Neural Network Motion Factor",
+            "Non-Negative Matrix Factorization",
+            "Near-Neighbor Motion Filter",
+            "Neural Node Mapping Function"
+        ],
+        "answer": "Non-Negative Matrix Factorization",
+        "explanation": "NNMF is the algorithm used to extract muscle synergies from EMG data."
+    },
+    {
+        "id": 24,
+        "question": "What is 'Neuroplasticity'?",
+        "options": [
+            "The rigidity of the skull",
+            "The brain's ability to modify synapses over time",
+            "The usage of plastic materials in implants",
+            "The generation of new neurons only"
+        ],
+        "answer": "The brain's ability to modify synapses over time",
+        "explanation": "Neuroplasticity refers to the brain's ability to adapt and modify its connections based on experience and environment."
+    },
+    {
+        "id": 25,
+        "question": "What is a 'Dark Neuron'?",
+        "options": [
+            "A neuron that does not emit light",
+            "A neuron whose activity is not detected by extracellular recording",
+            "A dead neuron",
+            "A neuron located in the substantial nigra"
+        ],
+        "answer": "A neuron whose activity is not detected by extracellular recording",
+        "explanation": "A 'dark neuron' is active but its signals are too weak or far away to be detected by the extracellular electrode."
+    },
+    {
+        "id": 26,
+        "question": "Fractional Anisotropy (FA) = 0 indicates...",
+        "options": [
+            "Highly anisotropic diffusion (organized fibers)",
+            "Isotropic diffusion (no preferred direction)",
+            "Total blockage of diffusion",
+            "High brain activity"
+        ],
+        "answer": "Isotropic diffusion (no preferred direction)",
+        "explanation": "An FA of 0 means diffusion is equal in all directions (isotropic), typical of fluid (CSF) rather than fibers."
+    },
+    {
+        "id": 27,
+        "question": "What is the 'pruning effect'?",
+        "options": [
+            "The growth of new dendrites",
+            "The elimination of synapses that are no longer useful",
+            "The cutting of axons during surgery",
+            "A data compression technique"
+        ],
+        "answer": "The elimination of synapses that are no longer useful",
+        "explanation": "Pruning is the process where the brain removes weak or unused synaptic connections to increase efficiency."
+    },
+    {
+        "id": 28,
+        "question": "Which of the following is true about Myelin?",
+        "options": [
+            "It slows down nerve impulses",
+            "It enables saltatory conduction, increasing speed",
+            "It is found only in the dendrites",
+            "It generates the action potential"
+        ],
+        "answer": "It enables saltatory conduction, increasing speed",
+        "explanation": "Myelin insulates axons, allowing the action potential to 'jump' (saltatory conduction) between nodes of Ranvier, speeding up transmission."
+    },
+    {
+        "id": 29,
+        "question": "The 'Nodes of Ranvier' are...",
+        "options": [
+            "Insulated parts of the axon",
+            "Gaps between myelinated sections where depolarization occurs",
+            "The terminal buttons of a synapse",
+            "Located in the cell nucleus"
+        ],
+        "answer": "Gaps between myelinated sections where depolarization occurs",
+        "explanation": "The Nodes of Ranvier are the exposed gaps in the myelin sheath where ion channels are concentrated."
+    },
+    {
+        "id": 30,
+        "question": "What is the primary disadvantage of EEG for BCI?",
+        "options": [
+            "It is invasive",
+            "High cost",
+            "Low spatial resolution and sensitivity to artifacts",
+            "Cannot detect brain rhythms"
+        ],
+        "answer": "Low spatial resolution and sensitivity to artifacts",
+        "explanation": "EEG signals are smeared by the skull and skin (low spatial resolution) and easily contaminated by muscle/eye noise."
+    },
+    {
+        "id": 31,
+        "question": "Which band is 'Gamma' activity?",
+        "options": [
+            "1-4 Hz",
+            "4-8 Hz",
+            "8-12 Hz",
+            "30-100 Hz"
+        ],
+        "answer": "30-100 Hz",
+        "explanation": "Gamma waves are high frequency (30-100 Hz) and related to sensory perception and intense cognitive activity."
+    },
+    {
+        "id": 32,
+        "question": "What is the 'Cocktail Party Problem' in the context of neural recording?",
+        "options": [
+            "Difficulty in separating individual voices (signals) from a mixture",
+            "Alcohol effects on the brain",
+            "Social anxiety disorders",
+            "Mixing of chemical neurotransmitters"
+        ],
+        "answer": "Difficulty in separating individual voices (signals) from a mixture",
+        "explanation": "In neural recording, it refers to the challenge of isolating single neuron signals from the combined activity of many background neurons."
+    },
+    {
+        "id": 33,
+        "question": "Which BCI type relies on Event-Related Desynchronization (ERD) of Mu/Beta rhythms?",
+        "options": [
+            "P300 BCI",
+            "SSVEP BCI",
+            "SMR (Sensorimotor Rhythms) / Motor Imagery",
+            "Invasive BCI"
+        ],
+        "answer": "SMR (Sensorimotor Rhythms) / Motor Imagery",
+        "explanation": "Motor Imagery BCIs detect the ERD (amplitude drop) in Mu/Beta bands when a user imagines movement."
+    },
+    {
+        "id": 34,
+        "question": "What is TMS (Transcranial Magnetic Stimulation)?",
+        "options": [
+            "Direct electrical stimulation of the scalp",
+            "Uses magnetic fields to induce electrical currents in the brain",
+            "Implanted magnets in the cortex",
+            "A type of MRI scan"
+        ],
+        "answer": "Uses magnetic fields to induce electrical currents in the brain",
+        "explanation": "TMS uses a changing magnetic field to non-invasively induce electric currents in the brain tissue."
+    },
+    {
+        "id": 35,
+        "question": "What is a 'Sham Device' in tDCS studies?",
+        "options": [
+            "A broken device",
+            "A control device that mimics sensation but delivers no real stimulation",
+            "A high-power stimulation mode",
+            "A device for cleaning electrodes"
+        ],
+        "answer": "A control device that mimics sensation but delivers no real stimulation",
+        "explanation": "A sham device is used as a placebo control to ensure observed effects are due to stimulation, not expectation."
+    },
+    {
+        "id": 36,
+        "question": "Which of these is NOT a limitation of non-invasive BCI?",
+        "options": [
+            "Indirect measurement of brain activity",
+            "Low temporal resolution (for some methods)",
+            "High surgical risk",
+            "Sensitivity to artifacts"
+        ],
+        "answer": "High surgical risk",
+        "explanation": "Non-invasive BCIs (like EEG) do not involve surgery, so 'High surgical risk' is NOT a limitation for them."
+    },
+    {
+        "id": 37,
+        "question": "What is the 'Refractory Period'?",
+        "options": [
+            "Time when a neuron causes a muscle to contract",
+            "Period after an Action Potential when a new AP cannot be easily generated",
+            "The duration of a synapse",
+            "The delay in BOLD response"
+        ],
+        "answer": "Period after an Action Potential when a new AP cannot be easily generated",
+        "explanation": "After firing, the neuron enters a refractory period (absolute or relative) where it cannot fire again immediately."
+    },
+    {
+        "id": 38,
+        "question": "In DTI, what does the ellipsoid represent?",
+        "options": [
+            "The shape of the neuron soma",
+            "The shape of water diffusion at a specific location",
+            "The magnetic field strength",
+            "The density of grey matter"
+        ],
+        "answer": "The shape of water diffusion at a specific location",
+        "explanation": "The diffusion ellipsoid serves as a model for how water diffuses in 3D space within a voxel."
+    },
+    {
+        "id": 39,
+        "question": "What is the difference between DWI and DTI?",
+        "options": [
+            "DWI measures general diffusion; DTI reconstructs direction limitations",
+            "DWI is invasive; DTI is non-invasive",
+            "DWI uses X-rays; DTI uses magnetic fields",
+            "There is no difference"
+        ],
+        "answer": "DWI measures general diffusion; DTI reconstructs direction limitations",
+        "explanation": "DWI provides general diffusion weighting, while DTI uses data from multiple directions to calculate the tensor and directionality."
+    },
+    {
+        "id": 40,
+        "question": "What is the function of the Basal Ganglia?",
+        "options": [
+            "Visual processing",
+            "Control of voluntary motor movements and procedural learning",
+            "Auditory processing",
+            "Digestion control"
+        ],
+        "answer": "Control of voluntary motor movements and procedural learning",
+        "explanation": "The basal ganglia are crucial for motor control, habit learning, and the selection of action."
+    },
+    {
+        "id": 41,
+        "question": "Which cells support and protect neurons?",
+        "options": [
+            "Glial cells (Neuroglia)",
+            "Stem cells",
+            "Red blood cells",
+            "Skin cells"
+        ],
+        "answer": "Glial cells (Neuroglia)",
+        "explanation": "Neuroglia are non-neuronal cells that maintain homeostasis, form myelin, and provide support and protection for neurons."
+    },
+    {
+        "id": 42,
+        "question": "What is the approximate resting potential of a neuron?",
+        "options": [
+            "-70 mV",
+            "+30 mV",
+            "0 mV",
+            "-100 mV"
+        ],
+        "answer": "-70 mV",
+        "explanation": "The resting membrane potential of a neuron is typically around -70 millivolts."
+    },
+    {
+        "id": 43,
+        "question": "What happens during depolarization?",
+        "options": [
+            "Chlorine enters",
+            "Potassium exits",
+            "Sodium (Na+) ions enter the cell",
+            "No ions move"
+        ],
+        "answer": "Sodium (Na+) ions enter the cell",
+        "explanation": "Depolarization is caused by the rapid influx of positive Sodium (Na+) ions into the neuron."
+    },
+    {
+        "id": 44,
+        "question": "What is the main advantage of electrical synapses over chemical ones?",
+        "options": [
+            "They are bidirectional and faster",
+            "They can amplify signals",
+            "They are more common",
+            "They use neurotransmitters"
+        ],
+        "answer": "They are bidirectional and faster",
+        "explanation": "Electrical synapses allow direct ion flow via gap junctions, making transmission virtually instantaneous and often bidirectional."
+    },
+    {
+        "id": 45,
+        "question": "What is an IPSP?",
+        "options": [
+            "Inhibitory Post-Synaptic Potential",
+            "Intracellular Potentiation Signal Potential",
+            "Integral Post-Synaptic Pulse",
+            "Internal Primary Sensory Pathway"
+        ],
+        "answer": "Inhibitory Post-Synaptic Potential",
+        "explanation": "IPSP stands for Inhibitory Post-Synaptic Potential, which hyperpolarizes the neuron, making it less likely to fire."
+    },
+    {
+        "id": 46,
+        "question": "Which neurotransmitter is primarily excitatory?",
+        "options": [
+            "GABA",
+            "Glutamate",
+            "Glycine",
+            "Serotonin"
+        ],
+        "answer": "Glutamate",
+        "explanation": "Glutamate is the major excitatory neurotransmitter in the mammalian central nervous system."
+    },
+    {
+        "id": 47,
+        "question": "What does 'Effective Connectivity' represent?",
+        "options": [
+            "The physical wiring",
+            "The statistical correlation",
+            "The causal influence one neuron exerts over another",
+            "The density of synapses"
+        ],
+        "answer": "The causal influence one neuron exerts over another",
+        "explanation": "Effective connectivity attempts to extract causal interactions (directionality) between neural elements."
+    },
+    {
+        "id": 48,
+        "question": "In extracellular recording, Zone 3 (>140\u00b5m) mainly contributes to...",
+        "options": [
+            "Single Unit Activity",
+            "Multi Unit Activity",
+            "Background Noise",
+            "LFP only"
+        ],
+        "answer": "Background Noise",
+        "explanation": "Neurons in Zone 3 are too far to be resolved individually and their activity blends into the background noise."
+    },
+    {
+        "id": 49,
+        "question": "What is a 'Raster Plot' used for?",
+        "options": [
+            "To visualize water diffusion",
+            "To observe the spiking activity of multiple neurons over time",
+            "To map the motor cortex",
+            "To plot EEG frequency power"
+        ],
+        "answer": "To observe the spiking activity of multiple neurons over time",
+        "explanation": "A raster plot displays the timing of action potentials (spikes) for many neurons simultaneously."
+    },
+    {
+        "id": 50,
+        "question": "Which filter is used to extract LFP (Local Field Potential)?",
+        "options": [
+            "High-pass filter (>300 Hz)",
+            "Low-pass filter (<1000 Hz, typically <300Hz)",
+            "Notch filter",
+            "Band-stop filter"
+        ],
+        "answer": "Low-pass filter (<1000 Hz, typically <300Hz)",
+        "explanation": "LFPs are the low-frequency component of the extracellular signal, representing summed synaptic activity."
+    },
+    {
+        "id": 51,
+        "question": "What is the 'Utah Array'?",
+        "options": [
+            "A non-invasive EEG cap",
+            "An implantable 'bed-of-nails' MEA for intracortical recording",
+            "A type of MRI scanner",
+            "A software for spike sorting"
+        ],
+        "answer": "An implantable 'bed-of-nails' MEA for intracortical recording",
+        "explanation": "The Utah Array is a microelectrode array with a grid of needles implanted into the cortex."
+    },
+    {
+        "id": 52,
+        "question": "What happens to the Hemodynamic Response (HR) during neuronal activation?",
+        "options": [
+            "Oxy-Hb decreases, Deoxy-Hb increases",
+            "Oxy-Hb increases, Deoxy-Hb decreases",
+            "Both remain constant",
+            "Blood flow stops"
+        ],
+        "answer": "Oxy-Hb increases, Deoxy-Hb decreases",
+        "explanation": "Neurovascular coupling causes an oversupply of oxygenated blood, raising Oxy-Hb and washing out Deoxy-Hb."
+    },
+    {
+        "id": 53,
+        "question": "Which of these is a limitation of fNIRS compared to fMRI?",
+        "options": [
+            "It is more expensive",
+            "It cannot image deep brain structures (limited penetration depth)",
+            "It requires a strong magnetic field",
+            "It has worse temporal resolution"
+        ],
+        "answer": "It cannot image deep brain structures (limited penetration depth)",
+        "explanation": "fNIRS uses light which can only penetrate a few centimeters, limiting it to cortical surface measurements."
+    },
+    {
+        "id": 54,
+        "question": "What is 'Diaschisis'?",
+        "options": [
+            "The growth of new neurons",
+            "Decreased activity in surviving neurons/regions connected to a damaged area",
+            "A type of epilepsy",
+            "Muscle spasticity"
+        ],
+        "answer": "Decreased activity in surviving neurons/regions connected to a damaged area",
+        "explanation": "Diaschisis is the loss of function in a brain region connected to a damaged area, due to loss of input."
+    },
+    {
+        "id": 55,
+        "question": "In TBS (Theta Burst Stimulation), what is the burst frequency?",
+        "options": [
+            "5 Hz",
+            "50 Hz",
+            "100 Hz",
+            "1 Hz"
+        ],
+        "answer": "50 Hz",
+        "explanation": "TBS consists of bursts of 3 pulses at 50 Hz, repeated at a theta rhythm (5 Hz)."
+    },
+    {
+        "id": 56,
+        "question": "Which rTMS protocol is typically inhibitory?",
+        "options": [
+            "High-frequency (>5 Hz)",
+            "Low-frequency (<1 Hz) and cTBS",
+            "Intermittent TBS (iTBS)",
+            "Single-pulse TMS"
+        ],
+        "answer": "Low-frequency (<1 Hz) and cTBS",
+        "explanation": "Low-frequency rTMS and Continuous Theta Burst Stimulation (cTBS) generally suppress/inhibit cortical excitability."
+    },
+    {
+        "id": 57,
+        "question": "What is 'Neuro-navigation' in TMS?",
+        "options": [
+            "Driving a car with a BCI",
+            "Using MRI data to visualize and track coil position over the brain in real-time",
+            "The brain's GPS system",
+            "Navigating the internet mentally"
+        ],
+        "answer": "Using MRI data to visualize and track coil position over the brain in real-time",
+        "explanation": "Neuronavigation systems allow precise targeting of TMS by co-registering the coil with the subject's structural MRI."
+    },
+    {
+        "id": 58,
+        "question": "What is tACS?",
+        "options": [
+            "Transcranial Alternating Current Stimulation",
+            "Transcranial Anodal Current Stimulation",
+            "Total Axonal Conduction Speed",
+            "Transient Action Current Source"
+        ],
+        "answer": "Transcranial Alternating Current Stimulation",
+        "explanation": "tACS uses alternating current to entrain natural brain oscillations."
+    },
+    {
+        "id": 59,
+        "question": "Which activity decreases during motor imagery in SMR-BCIs?",
+        "options": [
+            "Gamma power",
+            "Mu / Beta power (ERD)",
+            "Delta power",
+            "Heart rate"
+        ],
+        "answer": "Mu / Beta power (ERD)",
+        "explanation": "Event-Related Desynchronization (ERD) causes a drop in Mu/Beta power during movement or imagination."
+    },
+    {
+        "id": 60,
+        "question": "What is 'Spike Detection'?",
+        "options": [
+            "Identifying valid spikes from noise using a threshold",
+            "Counting dendrites",
+            "Detecting water molecules",
+            "Measuring skull thickness"
+        ],
+        "answer": "Identifying valid spikes from noise using a threshold",
+        "explanation": "The first step of spike sorting is detecting events that cross a voltage threshold."
+    },
+    {
+        "id": 61,
+        "question": "For a 'P300 Speller', how are rows/columns flashed?",
+        "options": [
+            "All at once",
+            "In a random or pseudo-random sequence",
+            "One by one in order",
+            "They do not flash"
+        ],
+        "answer": "In a random or pseudo-random sequence",
+        "explanation": "This randomness ensures the target stimulation is an 'oddball' event, eliciting the P300."
+    },
+    {
+        "id": 62,
+        "question": "What defines an 'Endogenous' BCI?",
+        "options": [
+            "Depends on external stimuli (like flashing lights)",
+            "Depends on voluntary self-regulation of brain rhythms (no external stimulus needed)",
+            "Is implanted inside the brain [User]",
+            "Uses metabolic signals only"
+        ],
+        "answer": "Depends on voluntary self-regulation of brain rhythms (no external stimulus needed)",
+        "explanation": "Endogenous BCIs (like Motor Imagery) relying on the user's internal intent rather than an external trigger."
+    },
+    {
+        "id": 63,
+        "question": "What is the 'Connector Hub' problem in DTI?",
+        "options": [
+            "Difficulty in soldering wires",
+            "Crossing fibers / Kissing fibers ambiguity",
+            "The hub is too expensive",
+            "Lack of connectors"
+        ],
+        "answer": "Crossing fibers / Kissing fibers ambiguity",
+        "explanation": "DTI assumes a single ellipsoid per voxel, so it fails to resolve voxels where multiple fiber populations cross."
+    },
+    {
+        "id": 64,
+        "question": "Which BCI modality has the highest information transfer rate (ITR)?",
+        "options": [
+            "SSVEP",
+            "P300",
+            "Motor Imagery",
+            "Slow Cortical Potentials"
+        ],
+        "answer": "SSVEP",
+        "explanation": "SSVEP-based BCIs typically offer higher ITRs because detections are faster and more robust than P300 or MI."
+    },
+    {
+        "id": 65,
+        "question": "What is 'Feature Extraction' in Spike Sorting?",
+        "options": [
+            "Removing the skull",
+            "Reducing the waveform to key parameters (e.g., PCA)",
+            "Extracting DNA",
+            "Drawing the neuron"
+        ],
+        "answer": "Reducing the waveform to key parameters (e.g., PCA)",
+        "explanation": "It reduces the dimensionality of the spike shapes to facilitate clustering."
+    },
+    {
+        "id": 66,
+        "question": "What is the frequency of 'Alpha' waves?",
+        "options": [
+            "0.5 - 4 Hz",
+            "4 - 8 Hz",
+            "8 - 12 Hz",
+            "13 - 30 Hz"
+        ],
+        "answer": "8 - 12 Hz",
+        "explanation": "Alpha waves are in the 8-12 Hz range, prominent in the occipital lobe during relaxation."
+    },
+    {
+        "id": 67,
+        "question": "What is the 'B-value' in DWI?",
+        "options": [
+            "The brightness of the image",
+            "A factor reflecting the strength and duration of the diffusion gradients",
+            "The magnetic field strength (Tesla)",
+            "The bandwidth"
+        ],
+        "answer": "A factor reflecting the strength and duration of the diffusion gradients",
+        "explanation": "The b-value determines the sensitivity to diffusion; higher b-values mean stronger diffusion weighting."
+    },
+    {
+        "id": 68,
+        "question": "What is the primary risk of TMS?",
+        "options": [
+            "Radioactivity",
+            "Inducing a seizure",
+            "Infection",
+            "Vision loss"
+        ],
+        "answer": "Inducing a seizure",
+        "explanation": "Though rare, the most serious safety concern with TMS is the induction of an epileptic seizure."
+    },
+    {
+        "id": 69,
+        "question": "What characterizes 'Saltatory Conduction'?",
+        "options": [
+            "Slow, continuous wave",
+            "Signal jumps between Nodes of Ranvier",
+            "Requires no energy",
+            "Occurs in dendrites"
+        ],
+        "answer": "Signal jumps between Nodes of Ranvier",
+        "explanation": "It describes the rapid propagation of APs in myelinated axons."
+    },
+    {
+        "id": 70,
+        "question": "What is the typical width of a Synaptic Cleft?",
+        "options": [
+            "1 meter",
+            "20-40 nm",
+            "1 mm",
+            "5 cm"
+        ],
+        "answer": "20-40 nm",
+        "explanation": "The gap in a chemical synapse is extremely small, typically 20-40 nanometers."
+    },
+    {
+        "id": 71,
+        "question": "Which ions are primarily involved in the Action Potential?",
+        "options": [
+            "Sodium (Na+) and Potassium (K+)",
+            "Calcium (Ca2+) and Iron (Fe)",
+            "Hydrogen (H+) and Oxygen (O)",
+            "Gold and Silver"
+        ],
+        "answer": "Sodium (Na+) and Potassium (K+)",
+        "explanation": "The AP is driven by the influx of Na+ (depolarization) and efflux of K+ (repolarization)."
+    },
+    {
+        "id": 72,
+        "question": "What is 'Spatial Resolution'?",
+        "options": [
+            "How fast a system records",
+            "How small a detail the system can resolve (location accuracy)",
+            "The cost of the device",
+            "The size of the screen"
+        ],
+        "answer": "How small a detail the system can resolve (location accuracy)",
+        "explanation": "Spatial resolution refers to the ability to distinguish between two close points in space."
+    },
+    {
+        "id": 73,
+        "question": "What is 'Temporal Resolution'?",
+        "options": [
+            "Location accuracy",
+            "How precisely the system can track changes over time",
+            "Duration of the experiment",
+            "The time of day"
+        ],
+        "answer": "How precisely the system can track changes over time",
+        "explanation": "Temporal resolution is the precision of a measurement with respect to time (e.g., ms vs sec)."
+    },
+    {
+        "id": 74,
+        "question": "Why is 'Microneurography' not used for BCI?",
+        "options": [
+            "It records from peripheral nerves, not the brain",
+            "It is too cheap",
+            "It is wireless",
+            "It is not a real technique"
+        ],
+        "answer": "It records from peripheral nerves, not the brain",
+        "explanation": "Microneurography records from PNS (nerves), while BCIs typically interface with the CNS (Brain)."
+    },
+    {
+        "id": 75,
+        "question": "What does the 'S' in 'LFS' (in DBS context) stand for?",
+        "options": [
+            "System",
+            "Stimulation",
+            "Spectrum",
+            "Sound"
+        ],
+        "answer": "Stimulation",
+        "explanation": "LFS often stands for Low-Frequency Stimulation."
+    },
+    {
+        "id": 76,
+        "question": "What is 'Bradykinesia'?",
+        "options": [
+            "Fast movement",
+            "Slowness of movement",
+            "Tremor",
+            "Loss of smell"
+        ],
+        "answer": "Slowness of movement",
+        "explanation": "A cardinal symptom of Parkinson's disease, characterized by slowness of movement."
+    },
+    {
+        "id": 77,
+        "question": "In the 'Motor Homunculus', why are hands so large?",
+        "options": [
+            "They are physically large",
+            "They require fine motor control/high density of neurons",
+            "It is a drawing error",
+            "They are closer to the head"
+        ],
+        "answer": "They require fine motor control/high density of neurons",
+        "explanation": "Cortical magnification: areas with complex function (fine motor skills) get more cortical real estate."
+    },
+    {
+        "id": 78,
+        "question": "Which part of the neuron sends output signals?",
+        "options": [
+            "Dendrite",
+            "Soma",
+            "Axon",
+            "Nucleus"
+        ],
+        "answer": "Axon",
+        "explanation": "The axon carries the action potential away from the soma to the synapses."
+    },
+    {
+        "id": 79,
+        "question": "What is a 'Patch Clamp'?",
+        "options": [
+            "A tool to hold cables",
+            "A technique to study ionic currents in individual isolated cells/patches",
+            "A surgical clamp",
+            "A software patch"
+        ],
+        "answer": "A technique to study ionic currents in individual isolated cells/patches",
+        "explanation": "Patch clamp recording allows the study of single or multiple ion channels in cells."
+    },
+    {
+        "id": 80,
+        "question": "What is the 'Grand Average' in ERP analysis?",
+        "options": [
+            "The best subject",
+            "The average of signals across all subjects/trials to enhance SNR",
+            "The total time",
+            "The maximum voltage"
+        ],
+        "answer": "The average of signals across all subjects/trials to enhance SNR",
+        "explanation": "Averaging many trials cancels out random noise, determining the 'Grand Average' ERP."
+    },
+    {
+        "id": 81,
+        "question": "What is 'Reuptake'?",
+        "options": [
+            "The absorption of neurotransmitters back into the presynaptic neuron",
+            "The creation of new vesicles",
+            "The breaking of the axon",
+            "The firing of an AP"
+        ],
+        "answer": "The absorption of neurotransmitters back into the presynaptic neuron",
+        "explanation": "Reuptake is a mechanism to clear neurotransmitters from the synaptic cleft for recycling."
+    },
+    {
+        "id": 82,
+        "question": "What is the main advantage of Magnetoencephalography (MEG)?",
+        "options": [
+            "It is portable",
+            "High temporal resolution and better spatial resolution than EEG (magnetic fields pass through skull)",
+            "It measures metabolism",
+            "It is cheap"
+        ],
+        "answer": "High temporal resolution and better spatial resolution than EEG (magnetic fields pass through skull)",
+        "explanation": "Magnetic fields are less distorted by the skull than electric fields, offering better localization than EEG."
+    },
+    {
+        "id": 83,
+        "question": "What is 'Isotropic Diffusion'?",
+        "options": [
+            "Diffusion in one direction only",
+            "Diffusion is uniform in all directions",
+            "No diffusion",
+            "Diffusion of solids"
+        ],
+        "answer": "Diffusion is uniform in all directions",
+        "explanation": "Isotropic means having the same physical properties in all directions (e.g., a sphere)."
+    },
+    {
+        "id": 84,
+        "question": "Which synergy extraction method assumes non-negative components?",
+        "options": [
+            "PCA (Principal Component Analysis)",
+            "NNMF (Non-Negative Matrix Factorization)",
+            "ICA (Independent Component Analysis)",
+            "FFT"
+        ],
+        "answer": "NNMF (Non-Negative Matrix Factorization)",
+        "explanation": "NNMF enforces non-negativity, which is physiologically realistic for muscle activations (muscles can't 'push', only pull/activate)."
+    },
+    {
+        "id": 85,
+        "question": "What does 'BOLD' stand for in fMRI?",
+        "options": [
+            "Brain Oxygen Level Detector",
+            "Blood Oxygenation Level Dependent",
+            "Big Old Large Data",
+            "Basic Organic Liquid Density"
+        ],
+        "answer": "Blood Oxygenation Level Dependent",
+        "explanation": "The BOLD signal contrast depends on the different magnetic properties of oxy- and deoxyhemoglobin."
+    },
+    {
+        "id": 86,
+        "question": "What is 'Proprioception'?",
+        "options": [
+            "Sense of smell",
+            "Sense of body position and movement",
+            "Sense of taste",
+            "Sense of time"
+        ],
+        "answer": "Sense of body position and movement",
+        "explanation": "Proprioception is the body's ability to sense its location, movements, and actions."
+    },
+    {
+        "id": 87,
+        "question": "What is the 'H-coil' used for?",
+        "options": [
+            "Deep TMS (reaching deeper structures)",
+            "Heating the brain",
+            "Radio reception",
+            "Cooling the scalp"
+        ],
+        "answer": "Deep TMS (reaching deeper structures)",
+        "explanation": "H-coils are specialized TMS coils designed to stimulate deeper brain regions than standard figure-8 coils."
+    },
+    {
+        "id": 88,
+        "question": "What is a 'Brain-Machine Interface' (BMI)?",
+        "options": [
+            "A connection between two brains",
+            "A device connecting the CNS to an external system",
+            "A type of surgery",
+            "A psychological test"
+        ],
+        "answer": "A device connecting the CNS to an external system",
+        "explanation": "BMI (or BCI) translates neural information into commands capable of controlling external software or hardware."
+    },
+    {
+        "id": 89,
+        "question": "Which lobe contains the Primary Visual Cortex?",
+        "options": [
+            "Frontal Lobe",
+            "Parietal Lobe",
+            "Occipital Lobe",
+            "Temporal Lobe"
+        ],
+        "answer": "Occipital Lobe",
+        "explanation": "The occipital lobe is the visual processing center of the mammalian brain."
+    },
+    {
+        "id": 90,
+        "question": "What is the 'Synaptic Weight'?",
+        "options": [
+            "The physical mass of the synapse",
+            "The strength/efficacy of the connection between two neurons",
+            "The number of vesicles",
+            "The length of the axon"
+        ],
+        "answer": "The strength/efficacy of the connection between two neurons",
+        "explanation": "Synaptic weight represents how much influence the presynaptic neuron has on the postsynaptic neuron."
+    },
+    {
+        "id": 91,
+        "question": "What characterizes a 'Dual Task'?",
+        "options": [
+            "Doing two motor tasks",
+            "Performing a motor task and a cognitive task simultaneously",
+            "Sleeping and dreaming",
+            "Two people doing a task"
+        ],
+        "answer": "Performing a motor task and a cognitive task simultaneously",
+        "explanation": "Dual tasking involves the concurrent execution of two distinct tasks, often one motor and one cognitive."
+    },
+    {
+        "id": 92,
+        "question": "What does a Dual Task Effect (DTE) > 0 typically indicate?",
+        "options": [
+            "Worse performance during dual task (cost)",
+            "Improved performance",
+            "No effect",
+            "The subject is asleep"
+        ],
+        "answer": "Worse performance during dual task (cost)",
+        "explanation": "A positive DTE usually represents a 'cost' or decrement in performance due to cognitive-motor interference."
+    },
+    {
+        "id": 93,
+        "question": "Why is Dual Tasking difficult for Parkinson's patients?",
+        "options": [
+            "They have damaged basal ganglia (automaticity lost) and rely on cortex",
+            "They have too much dopamine",
+            "Their vision is too sharp",
+            "They are too fast"
+        ],
+        "answer": "They have damaged basal ganglia (automaticity lost) and rely on cortex",
+        "explanation": "Damage to the basal ganglia impairs automatic movement, forcing reliance on cortical resources which are then competed for by the cognitive task."
+    },
+    {
+        "id": 94,
+        "question": "In gait analysis, why are EMG signals typically resampled to 1000 samples?",
+        "options": [
+            "To normalize the time duration of each gait cycle (0-100%)",
+            "To increase noise",
+            "To reduce file size",
+            "To make it sound better"
+        ],
+        "answer": "To normalize the time duration of each gait cycle (0-100%)",
+        "explanation": "Resampling normalizes the cycle length, allowing comparison across different steps and subjects regardless of speed."
+    },
+    {
+        "id": 95,
+        "question": "What cutoff frequency is typically used for High-Pass filtering EMG?",
+        "options": [
+            "35 Hz",
+            "1000 Hz",
+            "0.1 Hz",
+            "500 Hz"
+        ],
+        "answer": "35 Hz",
+        "explanation": "A 35 Hz high-pass filter is effective at removing motion artifacts."
+    },
+    {
+        "id": 96,
+        "question": "Which metric is used to estimate the optimal number of muscle synergies?",
+        "options": [
+            "VAF (Variance Accounted For)",
+            "BMI",
+            "IQ",
+            "HRV"
+        ],
+        "answer": "VAF (Variance Accounted For)",
+        "explanation": "VAF measures how well the extracted synergies reconstruct the original data."
+    },
+    {
+        "id": 97,
+        "question": "What are 'Exogenous' BCIs?",
+        "options": [
+            "BCIs that rely on external stimuli",
+            "BCIs implanted in the arm",
+            "BCIs for robots",
+            "BCIs that create oxygen"
+        ],
+        "answer": "BCIs that rely on external stimuli",
+        "explanation": "Exogenous BCIs require an external trigger (like a flashing light) to evoke a brain response."
+    },
+    {
+        "id": 98,
+        "question": "What is the standard name for electrode placement system?",
+        "options": [
+            "10-20 System",
+            "50-50 System",
+            "Grid layout",
+            "Random placement"
+        ],
+        "answer": "10-20 System",
+        "explanation": "The 10-20 system is the internationally recognized method for describing scalp electrode locations."
+    },
+    {
+        "id": 99,
+        "question": "Which brain rhythm is 4-7 Hz?",
+        "options": [
+            "Theta",
+            "Delta",
+            "Alpha",
+            "Beta"
+        ],
+        "answer": "Theta",
+        "explanation": "Theta waves (4-7 Hz) are associated with drowsiness or meditation."
+    },
+    {
+        "id": 100,
+        "question": "What is an 'Augmented' BCI?",
+        "options": [
+            "A BCI used to enhance normal human capabilities",
+            "A broken BCI",
+            "A very large BCI",
+            "A BCI for dogs"
+        ],
+        "answer": "A BCI used to enhance normal human capabilities",
+        "explanation": "Augmented BCI refers to using the technology to extend abilities beyond normal limits (e.g. controlling a third arm)."
+    },
+    {
+        "id": 101,
+        "question": "What are 'Wet Electrodes'?",
+        "options": [
+            "Electrodes requiring conductive gel",
+            "Electrodes used underwater",
+            "Electrodes made of water",
+            "Electrodes that sweat"
+        ],
+        "answer": "Electrodes requiring conductive gel",
+        "explanation": "Wet electrodes use a conductive gel to lower impedance and improve signal quality."
+    },
+    {
+        "id": 102,
+        "question": "What is 'Mu Rhythm' associated with?",
+        "options": [
+            "Motor activities (rest/movement)",
+            "Visual processing",
+            "Auditory processing",
+            "Smell"
+        ],
+        "answer": "Motor activities (rest/movement)",
+        "explanation": "Mu rhythms (8-13 Hz) over the sensorimotor cortex are desynchronized by movement."
+    },
+    {
+        "id": 103,
+        "question": "What distinguishes SSVEP from Transient VEP?",
+        "options": [
+            "SSVEP is a stable response to high-frequency (>6Hz) stimulation",
+            "SSVEP is slower",
+            "SSVEP is only one peak",
+            "SSVEP is random"
+        ],
+        "answer": "SSVEP is a stable response to high-frequency (>6Hz) stimulation",
+        "explanation": "Stimulation above 6 Hz causes the individual transient responses to overlap into a steady-state oscillation (SSVEP)."
+    },
+    {
+        "id": 104,
+        "question": "Where is the P300 potential most prominent?",
+        "options": [
+            "Create Pz (Parietal midline)",
+            "Occipital lobe",
+            "Frontal pole",
+            "Temporal lobe"
+        ],
+        "answer": "Create Pz (Parietal midline)",
+        "explanation": "The P300 component is typically largest over the parietal cortex (electrode Pz)."
+    },
+    {
+        "id": 105,
+        "question": "What represents ERD (Event-Related Desynchronization)?",
+        "options": [
+            "Decrease in power/amplitude of a rhythm",
+            "Increase in power",
+            "Flat line",
+            "Spike"
+        ],
+        "answer": "Decrease in power/amplitude of a rhythm",
+        "explanation": "ERD is defined as a percentage decrease in power relative to a reference interval."
+    },
+    {
+        "id": 106,
+        "question": "What is 'Neurofeedback'?",
+        "options": [
+            "Teaching a user to modulate brain activity via real-time feedback",
+            "Surgery",
+            "Taking drugs",
+            "Hearing voices"
+        ],
+        "answer": "Teaching a user to modulate brain activity via real-time feedback",
+        "explanation": "Neurofeedback is a training process where the user learns to control brain signals by seeing/hearing them represented."
+    },
+    {
+        "id": 107,
+        "question": "What is a 'B-Idirectional' BCI?",
+        "options": [
+            "Records signals AND delivers stimulation (feedback)",
+            "Two directions of movement",
+            "Two users",
+            "Records from two brains"
+        ],
+        "answer": "Records signals AND delivers stimulation (feedback)",
+        "explanation": "A bidirectional BCI closes the loop by providing sensory feedback (stimulation) back to the user's brain."
+    },
+    {
+        "id": 108,
+        "question": "What is the typical latency of P300?",
+        "options": [
+            "~300 ms (250-750 ms range)",
+            "10 ms",
+            "1 second",
+            "5 minutes"
+        ],
+        "answer": "~300 ms (250-750 ms range)",
+        "explanation": "P300 is named for its positive peak occurring approximately 300ms after the stimulus."
+    },
+    {
+        "id": 109,
+        "question": "What is a 'Locked-in' syndrome patient?",
+        "options": [
+            "Fully conscious but unable to move or speak",
+            "In prison",
+            "Unconscious",
+            "Sleepwalking"
+        ],
+        "answer": "Fully conscious but unable to move or speak",
+        "explanation": "Locked-in syndrome is a condition of complete paralysis except for eye movements, preserving consciousness."
+    },
+    {
+        "id": 110,
+        "question": "What is the 'Cocktail Party' effect in BCI?",
+        "options": [
+            "Separating the signal of interest from noise/background",
+            "Drinking while recording",
+            "Talking to many people",
+            "A party game"
+        ],
+        "answer": "Separating the signal of interest from noise/background",
+        "explanation": "It refers to the challenge of isolating a specific neural source from the superposition of many others."
+    },
+    {
+        "id": 111,
+        "question": "What is 'Signal-to-Noise Ratio' (SNR)?",
+        "options": [
+            "Ratio of useful signal power to background noise power",
+            "Volume of the device",
+            "Number of electrodes",
+            "Speed of the computer"
+        ],
+        "answer": "Ratio of useful signal power to background noise power",
+        "explanation": "High SNR is crucial for accurate BCI performance."
+    },
+    {
+        "id": 112,
+        "question": "What is 'Averaging' used for in ERPs?",
+        "options": [
+            "To cancel out random noise and reveal the evoked potential",
+            "To check the time",
+            "To simplify the data",
+            "To save space"
+        ],
+        "answer": "To cancel out random noise and reveal the evoked potential",
+        "explanation": "Averaging multiple trials reduces asynchronous noise, leaving the time-locked ERP visible."
+    },
+    {
+        "id": 113,
+        "question": "What does a 'Common Average Reference' (CAR) filter do?",
+        "options": [
+            "Subtracts the average of all channels from each channel",
+            "Adds all channels",
+            "Multiplies signals",
+            "Deletes data"
+        ],
+        "answer": "Subtracts the average of all channels from each channel",
+        "explanation": "CAR removes common-mode noise present on all electrodes."
+    },
+    {
+        "id": 114,
+        "question": "What is 'Peak Latency' in fNIRS?",
+        "options": [
+            "Time from stimulus onset to peak response",
+            "Height of the peak",
+            "Width of the peak",
+            "Color of the peak"
+        ],
+        "answer": "Time from stimulus onset to peak response",
+        "explanation": "Latency measures the delay of the hemodynamic response."
+    },
+    {
+        "id": 115,
+        "question": "What is 'SCP' (Slow Cortical Potential)?",
+        "options": [
+            "Slow voltage shifts (0.5-10s)",
+            "Fast spikes",
+            "Muscle twitch",
+            "Heart beat"
+        ],
+        "answer": "Slow voltage shifts (0.5-10s)",
+        "explanation": "SCPs are very low-frequency shifts in cortical potential."
+    },
+    {
+        "id": 116,
+        "question": "What occurs during 'Cortical Activation' in SCP training?",
+        "options": [
+            "Negative SCP shift",
+            "Positive SCP shift",
+            "No change",
+            "Seizure"
+        ],
+        "answer": "Negative SCP shift",
+        "explanation": "Cortical excitation/activation is typically associated with extensive surface negativity."
+    },
+    {
+        "id": 117,
+        "question": "What is 'Pattern Reversal' VEP?",
+        "options": [
+            "VEP elicited by checking/reversing a checkerboard",
+            "VEP from a flash",
+            "VEP from closing eyes",
+            "VEP from sleeping"
+        ],
+        "answer": "VEP elicited by checking/reversing a checkerboard",
+        "explanation": "Pattern reversal (e.g., black squares becoming white) is a standard method to elicit reliable VEPs."
+    },
+    {
+        "id": 118,
+        "question": "What are the typical peaks of a Pattern Reversal VEP?",
+        "options": [
+            "N75, P100, N135",
+            "P300",
+            "N400",
+            "N170"
+        ],
+        "answer": "N75, P100, N135",
+        "explanation": "The standard waveform includes a negative peak at 75ms, positive at 100ms, and negative at 135ms."
+    },
+    {
+        "id": 119,
+        "question": "What is a 'Dry Electrode' disadvantage?",
+        "options": [
+            "Higher impedance / more artifacts",
+            "Too wet",
+            "Requires water",
+            "Expensive"
+        ],
+        "answer": "Higher impedance / more artifacts",
+        "explanation": "Without gel, the skin-electrode contact is poorer, leading to higher noise."
+    },
+    {
+        "id": 120,
+        "question": "What is the 'Oddball Paradigm'?",
+        "options": [
+            "Presenting rare stimuli amidst frequent ones",
+            "Throwing balls",
+            "A dance",
+            "A math problem"
+        ],
+        "answer": "Presenting rare stimuli amidst frequent ones",
+        "explanation": "This paradigm is the standard method to elicit the P300 response."
+    },
+    {
+        "id": 121,
+        "question": "What is the frequency of 'Beta' waves?",
+        "options": [
+            "12-30 Hz",
+            "1-4 Hz",
+            "50-100 Hz",
+            "0 Hz"
+        ],
+        "answer": "12-30 Hz",
+        "explanation": "Beta waves are associated with active thinking and alertness."
+    },
+    {
+        "id": 122,
+        "question": "What is 'Microwire' recording?",
+        "options": [
+            "Using fine wires to record single/multi units",
+            "Using a microphone",
+            "Recording wifi",
+            "Using a large cable"
+        ],
+        "answer": "Using fine wires to record single/multi units",
+        "explanation": "Microwires are a type of invasive electrode for extracellular recording."
+    },
+    {
+        "id": 123,
+        "question": "What is 'DDT' (typo in PDF - DTI)? What is 'DTI'?",
+        "options": [
+            "Diffusion Tensor Imaging",
+            "Double Time Imaging",
+            "Deep Tissue Image",
+            "Direct Transmission Interface"
+        ],
+        "answer": "Diffusion Tensor Imaging",
+        "explanation": "DTI stands for Diffusion Tensor Imaging."
+    },
+    {
+        "id": 124,
+        "question": "What does a 'Tine' refer to in Utah Array?",
+        "options": [
+            "The individual needle/electrode",
+            "The connector",
+            "The wire",
+            "The computer"
+        ],
+        "answer": "The individual needle/electrode",
+        "explanation": "The array is a grid of 'tines' or needles that penetrate the cortex."
+    },
+    {
+        "id": 125,
+        "question": "What is the approximate length of Utah Array tines?",
+        "options": [
+            "1.5 - 2.0 mm",
+            "1 cm",
+            "10 cm",
+            "0.1 mm"
+        ],
+        "answer": "1.5 - 2.0 mm",
+        "explanation": "They are designed to reach specific cortical layers (e.g., IV/V) without going too deep."
+    },
+    {
+        "id": 126,
+        "question": "What is 'Hemoglobin'?",
+        "options": [
+            "Oxygen-carrying protein in blood",
+            "Brain cell",
+            "Neurotransmitter",
+            "Bone"
+        ],
+        "answer": "Oxygen-carrying protein in blood",
+        "explanation": "fNIRS detects changes in oxygenated vs deoxygenated hemoglobin."
+    },
+    {
+        "id": 127,
+        "question": "What is 'Oxy-Hb'?",
+        "options": [
+            "Oxygenated Hemoglobin",
+            "Oxidized Hair",
+            "Oxygen Home",
+            "Oxytocin"
+        ],
+        "answer": "Oxygenated Hemoglobin",
+        "explanation": "Oxy-Hb is hemoglobin carrying oxygen."
+    },
+    {
+        "id": 128,
+        "question": "What is 'Deoxy-Hb'?",
+        "options": [
+            "Deoxygenated Hemoglobin",
+            "DNA",
+            "Dead Hemoglobin",
+            "Detox"
+        ],
+        "answer": "Deoxygenated Hemoglobin",
+        "explanation": "Deoxy-Hb is hemoglobin that has released its oxygen."
+    },
+    {
+        "id": 129,
+        "question": "What is 'Optical Density'?",
+        "options": [
+            "The absorbance of light by a medium",
+            "The weight of the eye",
+            "The density of glasses",
+            "Vision quality"
+        ],
+        "answer": "The absorbance of light by a medium",
+        "explanation": "fNIRS calculates concentration changes based on changes in optical density (Beer-Lambert Law)."
+    },
+    {
+        "id": 130,
+        "question": "What is 'Beer-Lambert Law'?",
+        "options": [
+            "Relates light attenuation to concentration of absorber",
+            "Relates alcohol to drunkenness",
+            "Relates beer to foam",
+            "Relates pressure to volume"
+        ],
+        "answer": "Relates light attenuation to concentration of absorber",
+        "explanation": "This physical law is the foundation of NIRS."
+    },
+    {
+        "id": 131,
+        "question": "What is 'Montage' in EEG?",
+        "options": [
+            "The arrangement of electrodes",
+            "A video edit",
+            "A glue",
+            "A type of cap"
+        ],
+        "answer": "The arrangement of electrodes",
+        "explanation": "Montage refers to the specific spatial layout and reference configuration of electrodes."
+    },
+    {
+        "id": 132,
+        "question": "What is 'Impedance' in EEG?",
+        "options": [
+            "Resistance to AC current flow at electrode interface",
+            "Intelligence of the user",
+            "Importance of the signal",
+            "Speed of the signal"
+        ],
+        "answer": "Resistance to AC current flow at electrode interface",
+        "explanation": "Low impedance is necessary for good signal quality."
+    },
+    {
+        "id": 133,
+        "question": "What is the 'Substantia Nigra' associated with?",
+        "options": [
+            "Dopamine production / Parkinson's disease",
+            "Vision",
+            "Hearing",
+            "Smell"
+        ],
+        "answer": "Dopamine production / Parkinson's disease",
+        "explanation": "Loss of neurons in the Substantia Nigra pars compacta is the hallmark of Parkinson's disease."
+    }
+]
